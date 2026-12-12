@@ -1,0 +1,6 @@
+{
+  "name": "Incident Log Analyzer for On-Call Engineers",
+  "description": "AI-powered incident log analyzer with Python log deduplication, token optimization, chronological timeline reconstruction, and Gemini root-cause analysis for on-call engineers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
